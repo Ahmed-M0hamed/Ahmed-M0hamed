@@ -1,16 +1,66 @@
-## Hi there 👋
+# Ahmed Mohamed 👨‍💻
 
-<!--
-**Ahmed-M0hamed/Ahmed-M0hamed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Machine Learning & AI Engineer
 
-Here are some ideas to get you started:
+🎓 ECE Engineering student passionate about ML , Deep learning and AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🤖 AI & ML Enthusiast
+- ⚡ Building end to end ML/AI applications using TensorFlow, PyTorch, OpenCV, Langchain , React, and FastAPI 
+- 📚 Constantly learning new AI technologies and frameworks
+
+---
+
+## 🛠️ Skills
+
+### Languages
+🐍 Python • 💻 C++ • ⚙️ C • 🌐 JavaScript • 🎯 SQL
+
+### Machine Learning & Deep Learning
+🔥 TensorFlow • ⚡ PyTorch • 🧠 Keras • 📊 Scikit-learn • 🤗 Hugging Face
+
+### Data Science
+📈 NumPy • 🐼 Pandas • 📊 Matplotlib • 📉 Seaborn
+
+### Core Skills
+🧩 Problem Solving • 🗣️ Communication • 🎤 Presentation Skills • 🇬🇧 English Proficiency
+
+---
+
+## 📚 Certifications
+
+🏅 Deep Learning Specialization — Coursera  
+🏅 TensorFlow Developer Specialization — Coursera  
+🏅 Natural Language Processing Specialization — Coursera  
+🏅 Advanced TensorFlow Techniques — Coursera  
+🏅 PyTorch for Deep Learning Specialization — Coursera  
+🏅 LLM Bootcamp — Berkeley University  
+🏅 Building AI Agents and Agentic Workflows — IBM / Coursera  
+🏅 MLOps on Google Cloud Specialization — Coursera  
+🏅 Machine Learning Scientist Track — DataCamp
+
+---
+
+## 📫 Connect With Me
+
+💼 LinkedIn  
+https://www.linkedin.com/in/ahmed-mohamed-323514213
+
+📧 Email  
+iamahmedmohamed11@gmail.com
+
+---
+
+## 📈 Current Focus
+
+🚀 Real-Time Computer Vision Applications  
+🤖 AI Agents & Agentic Workflows  
+🧠 LLM  
+☁️ MLOps & Model Deployment  
+🌐 Full-Stack AI Systems
+---
+
+⭐ Always learning, building, and experimenting with AI technologies.
